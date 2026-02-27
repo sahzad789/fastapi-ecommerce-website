@@ -1,0 +1,61 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f3f3f3;
+}
+
+.navbar{
+background:#131921;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.navbar a{
+color:white;
+margin-left:15px;
+text-decoration:none;
+}
+
+.logo{
+margin:0;
+}
+
+.container{
+padding:20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns: repeat(auto-fill, minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:5px;
+box-shadow:0 0 5px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:contain;
+}
+
+.card button{
+background:#ffd814;
+border:none;
+padding:10px;
+margin-top:5px;
+cursor:pointer;
+width:100%;
+}
+
+.card button.buy{
+background:#ffa41c;
+}

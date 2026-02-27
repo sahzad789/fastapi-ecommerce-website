@@ -1,0 +1,5 @@
+venv/
+lpu/
+__pycache__/
+*.db
+static/images/
